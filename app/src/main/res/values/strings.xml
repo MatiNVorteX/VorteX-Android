@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Vortex-Android</string>
+    <string name="tile_label">Vortex VPN</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_connect">Connect</string>
+    <string name="tab_scan">Scan</string>
+    <string name="tab_split">Split</string>
+    <string name="tab_exit">Exit Node</string>
+    <string name="tab_config">Config</string>
+
+    <!-- Connection States -->
+    <string name="state_disconnected">Disconnected</string>
+    <string name="state_preparing">Preparing TUN</string>
+    <string name="state_handshaking">Handshaking</string>
+    <string name="state_chaining">Chaining Exit Node</string>
+    <string name="state_connected">Protected</string>
+    <string name="state_reconnecting">Reconnecting</string>
+    <string name="state_error">Connection Error</string>
+
+    <!-- Actions & Labels -->
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_verify_chain">Verify Chain</string>
+    <string name="action_start_scan">Start Scan</string>
+    <string name="action_stop_scan">Stop</string>
+    <string name="action_apply_best">Apply Best</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_vpn">Vortex VPN Tunnel</string>
+    <string name="notif_channel_vpn_desc">Persistent status and live traffic metrics for Vortex-Android VPN service</string>
+    <string name="notif_vpn_running">Vortex Tunnel Active</string>
+    <string name="notif_action_disconnect">Disconnect</string>
+
+    <!-- Accessibility Descriptions -->
+    <string name="cd_power_button">Toggle Vortex VPN connection</string>
+    <string name="cd_refresh_ip">Refresh ingress and egress IP addresses</string>
+    <string name="cd_theme_toggle">Switch app color theme</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="cd_add_profile">Create new VPN profile</string>
+    <string name="cd_import_config">Import WireGuard or AmneziaWG configuration</string>
+    <string name="cd_generate_keys">Generate new Curve25519 key pair</string>
+    <string name="cd_add_exit_node">Add new exit node</string>
+    <string name="cd_add_package">Add package ID manually</string>
+    <string name="cd_open_vpn_settings">Open Android system VPN settings for OS-level Always-on and Kill Switch</string>
+</resources>
